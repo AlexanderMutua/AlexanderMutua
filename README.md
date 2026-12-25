@@ -12,6 +12,10 @@ PhD researcher at Technological University Dublin, working on quantum machine le
 - Short-term traffic forecasting with limited training data
 - Fair comparison of quantum and classical models
 
+## Research highlight
+
+**Battery health prediction with quantum machine learning ([CITS 2025](https://doi.org/10.1109/CITS65975.2025.11099466)):** our variational quantum neural network slightly outperformed an LSTM on the NASA B0005 and B0006 batteries, with a root mean square error of 0.0346, lower by 0.0017. It took much longer to train.
+
 ## Selected projects
 
 - **[Quantum battery health prediction](https://github.com/AlexanderMutua/quantum-battery-health-prediction):** a fair test of quantum and classical models on batteries they have never seen, using only 15 minutes of each discharge so that capacity cannot leak into the inputs.
