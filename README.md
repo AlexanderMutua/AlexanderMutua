@@ -20,6 +20,7 @@ PhD researcher at Technological University Dublin, working on quantum machine le
 
 - **[Quantum battery health prediction](https://github.com/AlexanderMutua/quantum-battery-health-prediction):** a fair test of quantum and classical models on batteries they have never seen, using only 15 minutes of each discharge so that capacity cannot leak into the inputs.
 - **[Click prediction for Huawei Tech Arena 2026](https://github.com/AlexanderMutua/Huawei-Tech-Arena-2026):** predicting which recommended item a user will click, with matrix factorisation, LightGBM and strict control of time leakage.
+- **[ICU mortality prediction](https://github.com/AlexanderMutua/icu-mortality-prediction):** my MSc dissertation, revisited. It predicts risk from first-day data only and shows how columns recorded after the outcome had inflated the original scores.
 
 ## Current work
 
