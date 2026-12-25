@@ -50,7 +50,7 @@ PhD researcher at Technological University Dublin, working on quantum machine le
 ## Education
 
 - **PhD research**, Technological University Dublin (in progress)
-- **MSc in Advanced Computer Science**, Swansea University. Dissertation: "ICU Mortality Rate Prediction Using Machine Learning", 2022.
+- **MSc in Advanced Computer Science**, Swansea University (Chevening Scholar). Dissertation: "ICU Mortality Rate Prediction Using Machine Learning", 2022.
 
 ## Teaching
 
