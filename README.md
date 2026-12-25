@@ -47,6 +47,11 @@ PhD researcher at Technological University Dublin, working on quantum machine le
 
 - A. M. Mutua, R. de Fréin, A. Malik, K. Eliel, S. Marco and P. Maxime, "Optimising Electric Vehicle Charging Infrastructure in Dublin using GEECharge," *IET Conference Proceedings*, vol. 2023, no. 24, pp. 81–86. [doi:10.1049/icp.2023.3130](https://doi.org/10.1049/icp.2023.3130)
 
+## Education
+
+- **PhD research**, Technological University Dublin (in progress)
+- **MSc in Advanced Computer Science**, Swansea University. Dissertation: "ICU Mortality Rate Prediction Using Machine Learning", 2022.
+
 ## Teaching
 
 - **Machine learning:** 13 practical notebooks, from linear regression to neural networks and explainable AI.
